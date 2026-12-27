@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "blockesp",
+  "version": "${version}",
+  "name": "Block ESP",
+  "description": "Ausgewaehlte Bloecke durch Waende sehen.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["de.blockesp.BlockEspClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
